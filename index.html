@@ -12,6 +12,7 @@
     <main class="quiz-container">
         <button id="restart-btn" class="restart-btn" type="button">הַתְחֵל מֵחָדָשׁ</button>
         <button id="math-toggle-btn" class="math-toggle-btn" type="button">חֶשְׁבּוֹן</button>
+        <button id="multiplication-nav-btn" class="multiplication-nav-btn" type="button" hidden>לימוד לוח הכפל</button>
         <h1 id="app-title">הַתְאֵם מִלָּה לַתְּמוּנָה</h1>
         <p id="score">נִיקּוּד: 0 | נוֹתְרוּ שְׁאֵלוֹת: 100</p>
         <label class="question-count-control" for="question-count-input">
@@ -34,6 +35,21 @@
             <div id="math-options" class="options"></div>
         </section>
 
+        <section id="multiplication-section" class="multiplication-section" hidden>
+            <p class="multiplication-help">בחרו את הכפל שתרצו לתרגל:</p>
+            <div id="multiplication-tables" class="multiplication-tables"></div>
+            <p id="multiplication-problem" class="math-problem" dir="ltr"></p>
+            <label class="multiplication-answer-label" for="multiplication-answer-input">
+                תשובה:
+                <input id="multiplication-answer-input" type="number" inputmode="numeric" />
+            </label>
+            <div class="multiplication-actions">
+                <button id="multiplication-check-btn" class="multiplication-check-btn" type="button">בדיקה</button>
+                <button id="multiplication-back-btn" class="multiplication-back-btn" type="button">חזרה לחשבון</button>
+            </div>
+            <p id="multiplication-feedback" class="feedback"></p>
+        </section>
+
         <p id="feedback" class="feedback"></p>
         <div id="result-overlay" class="result-overlay" hidden>
             <button id="result-close-btn" class="result-close-btn" type="button" aria-label="סגור">×</button>
@@ -52,6 +68,7 @@
     <script src="data.js"></script>
     <script src="word-quiz.js"></script>
     <script src="math-quiz.js"></script>
+    <script src="multiplication-quiz.js"></script>
     <script src="script.js"></script>
 </body>
 
