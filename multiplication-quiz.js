@@ -101,7 +101,7 @@ function createMultiplicationQuizModule(config) {
         }
 
         const table = selectedTables[Math.floor(Math.random() * selectedTables.length)];
-        const multiplier = Math.floor(Math.random() * 11);
+        const multiplier = Math.floor(Math.random() * 9) + 2;
 
         return {
             text: `${table} × ${multiplier} = ?`,
